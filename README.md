@@ -1,0 +1,2 @@
+# NEUROGLIDE---An-EOG-and-ESP32-Controlled-Smart-Wheelchair-with-obstacle-avoidance-
+ Developed an intelligent EOG-controlled smart wheelchair using ESP32 and ESP-NOW for real-time wireless navigation. Features include eye-movement based control, obstacle detection using VL53L0X sensor, automatic motor stopping, safety alerts, and manual/auto modes for assistive healthcare and smart mobility applications.
